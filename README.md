@@ -1,5 +1,6 @@
 # ha-family-day-card
 
+<!-- ha-marketplace:exclude-start -->
 [![Marketplace](https://img.shields.io/badge/Marketplace-Custom-41BDF5.svg)](https://www.home-assistant.io/integrations/marketplace/)
 [![HACS Validation](https://github.com/juju35/ha-family-day-card/actions/workflows/hacs.yml/badge.svg)](https://github.com/juju35/ha-family-day-card/actions/workflows/hacs.yml)
 [![Validate](https://github.com/juju35/ha-family-day-card/actions/workflows/validate.yml/badge.svg)](https://github.com/juju35/ha-family-day-card/actions/workflows/validate.yml)
@@ -7,6 +8,7 @@
 [![Release](https://img.shields.io/github/v/release/juju35/ha-family-day-card)](https://github.com/juju35/ha-family-day-card/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/juju35/ha-family-day-card/blob/main/LICENSE)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/julienstep9)
+<!-- ha-marketplace:exclude-end -->
 
 <p align="center"><img src="https://raw.githubusercontent.com/juju35/ha-family-day-card/main/images/icon.svg" alt="Family Day Card" width="120"></p>
 
@@ -63,6 +65,7 @@ None is required: without Workday, school days are Monday to Friday (or `school_
 
 Home Assistant 2024.8 or later. For the French school holidays: add the **Remote calendar** integration with the ICS link of your zone (A, B, C, Corsica…) from the ministry's [Calendrier scolaire](https://data.education.gouv.fr/explore/dataset/fr-en-calendrier-scolaire/) dataset; for public holidays, the **Holiday** integration (country France); for days off, **Workday** (country France); for the timetables, the [Pronote](https://github.com/delphiki/hass-pronote) custom integration with one entry per child.
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
 ### Via the Marketplace (recommended)
@@ -90,6 +93,7 @@ The Marketplace adds the resource `/local/community/ha-family-day-card/family-da
    - URL: `/local/family-day-card.js`
    - Type: **JavaScript Module**
 4. Clear your browser cache and refresh
+<!-- ha-marketplace:exclude-end -->
 
 ## Configuration
 
