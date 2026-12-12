@@ -127,8 +127,6 @@ export class FamilyDayCardEditor extends HTMLElement {
     const tr = (k) => t(this._hass, this._config, k);
     if (!this._form) {
       this._form = document.createElement("ha-form");
-      this._form.computeLabel = (s) => tr(`opt_${s.name}`);
-      this._form.computeHelper = (s) => (["workday", "school_holidays", "ignore", "public_holidays", "waste", "birthdays", "zoom", "school_days"].includes(s.name) ? tr(`help_${s.name}`) : undefined);
       this._form.addEventListener("value-changed", (ev) => {
         ev.stopPropagation();
         this._config = withIgnore(cleanConfig(ev.detail.value, this._defaults(ev.detail.value)), ev.detail.value.ignore);
@@ -147,9 +145,13 @@ export class FamilyDayCardEditor extends HTMLElement {
       this._dataDeps = [this._config];
       this._form.data = data;
     }
-    const deps = [lang(this._hass, this._config)];
+    // A translated text among the dependencies: the schema (translated option labels) and the label functions are set
+    // again once the language's translations have loaded after a first render in English.
+    const deps = [lang(this._hass, this._config), tr("opt_workday")];
     if (!sameDeps(this._schemaDeps, deps)) {
       this._schemaDeps = deps;
+      this._form.computeLabel = (s) => tr(`opt_${s.name}`);
+      this._form.computeHelper = (s) => (["workday", "school_holidays", "ignore", "public_holidays", "waste", "birthdays", "zoom", "school_days"].includes(s.name) ? tr(`help_${s.name}`) : undefined);
       this._form.schema = this._schema();
     }
   }
