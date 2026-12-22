@@ -559,12 +559,12 @@ test("the sun's rays turn around its centre in every browser (transform-box of t
   assert.match(src, /\.a-sun \.rays rect \{ transform-box: view-box; \}/);
 });
 
-test("the illustrated header: tomorrow's scene and ground, the icon coloured by its kind, night mode, unique ids", async () => {
+test("the illustrated header: tomorrow's scene and ground, the icon coloured by its kind, night mode, no ids", async () => {
   const cases = [
     [SCENARIOS.sunday, "school", "lawn", /class="fds-bus"/],
-    [SCENARIOS.friday, "weekend", "lawn", /class="fds-swing"/],
+    [SCENARIOS.friday, "weekend", "lawn", /class="fds-kite"/],
     [SCENARIOS.armistice_eve, "public_holiday", "lawn", /class="fds-burst/],
-    [SCENARIOS.holidays, "holidays", "sand", /class="fds-sea"/],
+    [SCENARIOS.holidays, "holidays", "sand", /class="fds-boat"/],
   ];
   for (const [now, kind, ground, part] of cases) {
     const { fd, hass } = setup(now);
@@ -592,11 +592,9 @@ test("the illustrated header: tomorrow's scene and ground, the icon coloured by 
   assert.equal(await night({ ...hass, themes: { darkMode: true } }), true);
   assert.equal(await night({ ...hass, themes: { darkMode: true } }, { illustration_theme: "day" }), false);
   assert.equal(await night(hass, { illustration_theme: "night" }), true);
-  // Each card has its own ids; the mini card has the banner too; illustration: false brings the classic header back.
+  // The scene has no id to share between two cards; the mini card has the banner too; illustration: false brings the classic header back.
   const a = html(await mount(fd, hass, {}, fd.FamilyDayMiniCard));
-  const b = html(await mount(fd, hass, {}, fd.FamilyDayMiniCard));
-  const id = (h) => h.match(/id="(fd-glow-\d+)"/)[1];
-  assert.notEqual(id(a), id(b));
+  assert.doesNotMatch(a.match(/<svg class="fd-scene[\s\S]*?<\/svg>/)[0], /\bid=/);
   assert.match(a, /class="banner k-school/);
   const classic = html(await mount(fd, hass, { illustration: false }));
   assert.doesNotMatch(classic, /class="banner/);

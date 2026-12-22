@@ -8,11 +8,10 @@ import { addDays, dayKey, diffDays, fmtDay, fmtRel, fmtTime, fmtWeekday, upperFi
 import { calendarData, checkDate, covering, parseEvents } from "./calendar-events.js";
 import { discover } from "./discovery-through-registries.js";
 import { subjectName, timetableOf } from "./pronote-timetables.js";
-import { SCENE_STYLE, SCHOOL_ICON, art, fdSceneSvg, isNight } from "./pictures-days.js";
+import { SCENE_STYLE, SCHOOL_ICON, art, fdSceneSvg, fitScene, isNight } from "./pictures-days.js";
 import { ART_STYLE, BASE_STYLE, FULL_STYLE, MINI_STYLE, TWODAY_STYLE } from "./styles.js";
 import { holdUnderPress, morph, sameDeps, watchOutside } from "./interaction-helpers.js";
 
-export let fdUid = 0;
 
 // The width of an element's whole text in its own font, in fractional pixels (scrollWidth is rounded).
 export let fdTextCtx;
@@ -29,7 +28,6 @@ export class FamilyDayBase extends HTMLElement {
   constructor() {
     super();
     this.attachShadow({ mode: "open" });
-    this._uid = ++fdUid;
     this._html = "";
     this._kinds = {};
     this._ghosts = {};
@@ -197,6 +195,7 @@ export class FamilyDayBase extends HTMLElement {
       // Still into the ground (a long answer on the narrowest mini card): the answer one line shorter.
       else if (banner && t.querySelector(":scope > .sub") && t.getBoundingClientRect().bottom > floor + 0.5) t.classList.add("tight");
     }
+    fitScene(this.shadowRoot, ".htext :is(.name, .sub, .chip)", 0.5);
   }
 
   _onClick(ev) {
@@ -490,7 +489,7 @@ export class FamilyDayBase extends HTMLElement {
     const pill = esc(this._kindLabel(day.kind));
     return `
       <div class="banner k-${day.kind}${night ? " night" : ""}">
-        ${fdSceneSvg(day.kind, night, this._uid)}
+        ${fdSceneSvg(day.kind, night)}
         <div class="htext">
           <span class="badge" role="img" title="${pill}" aria-label="${pill}">${svgIcon(SCHOOL_ICON)}</span>
           ${this._titles({ name, nameCls, sub, subCls, day })}
