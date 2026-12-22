@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.6.0 - 2026-12-22
+
+### Features
+- The illustrated header is redrawn for each kind of day: the school and its bus, a parent and a child flying a kite in the park for the weekend, the beach for the holidays, the decked town hall and its fireworks for a public holiday, a hammock in front of the house for a day off.
+- The bus still drives up, the flags flutter, the waves roll, the fireworks burst; the kite and the sailing boat sway too.
+- The scene fades in right of the text, whatever the length of the answer and the width of the card.
+
 ## 1.5.5 - 2026-12-12
 
 ### Fixes
