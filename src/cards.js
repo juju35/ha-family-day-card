@@ -165,12 +165,23 @@ export class FamilyDayBase extends HTMLElement {
     this._fitPill();
   }
 
+  // A pill on a line of its own leaves it for a moment to be measured: the card keeps the height it had before the
+  // drawing meanwhile, or a page scrolled to its end would move up.
+  _fitPill() {
+    const { style } = this;
+    if (style) style.minHeight = `${this._fitHeight || 0}px`;
+    this._measurePill();
+    if (!style) return;
+    style.minHeight = "";
+    this._fitHeight = this.offsetHeight;
+  }
+
   // Tomorrow's status pill, measured after each render and on a new width (in every language): it sits on the title's
   // row, right after the title, only when the whole title (on one line) and the pill's whole label fit there;
   // otherwise it takes a line of its own under the subtitle (.below). When the lines do not fit in the banner above
   // the ground, or the label does not fit its line, the pill shows its dot alone (.dot-only): beside the title when
   // the whole title leaves it room, else under the subtitle, the answer then one line shorter if need be (.tight).
-  _fitPill() {
+  _measurePill() {
     for (const t of this.shadowRoot?.querySelectorAll?.(".titles") || []) {
       const row = t.querySelector(".title-row");
       const pill = row?.querySelector(":scope > .chip");
