@@ -611,9 +611,9 @@ test("the status pill is placed by measure: beside the whole title, else under t
   assert.match(src, /\.titles\.dot-only \.chip-text \{ display: none; \}/);
   assert.match(src, /@container fd-card \(max-width: 200px\) \{ \.titles \.chip \{ padding: 4px; \} \.titles \.chip-text \{ display: none; \} \}/);
   // Measured after each render: the whole title, the room on its row, the line under the subtitle and the ground
-  const fit = src.slice(src.indexOf("  _fitPill() {"), src.indexOf("\n  }\n", src.indexOf("  _fitPill() {")));
+  const fit = src.slice(src.indexOf("  _measurePill() {"), src.indexOf("\n  }\n", src.indexOf("  _measurePill() {")));
   for (const part of ["fdTextWidth(name)", 'classList.add("below")', 'classList.add("dot-only")', '.querySelector(".fd-ground")', "tx.scrollWidth <= tx.clientWidth"])
-    assert.ok(fit.includes(part), `_fitPill measures ${part}`);
+    assert.ok(fit.includes(part), `_measurePill measures ${part}`);
   assert.match(src, /morph\(root, tpl\.content\);\n {4}\}\n {4}this\._fitPill\(\);/, "fitted again after each render");
 });
 
