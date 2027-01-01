@@ -449,7 +449,7 @@ export class FamilyDayBase extends HTMLElement {
   // first answer after loading (unknown before) comes in without it.
   _glyph(slot, kind, inner) {
     const prev = this._kinds[slot];
-    if (prev && prev !== "unknown" && prev !== kind) {
+    if (prev && prev !== "unknown" && prev !== kind && this._config.animations !== false) {
       this._ghosts[slot] = prev;
       this._swaps[slot] = this._swaps[slot] === "a" ? "b" : "a";
     }

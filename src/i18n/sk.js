@@ -35,6 +35,7 @@ export default {
   opt_show_countdown: "Zobraziť odpočítavanie do prázdnin",
   opt_language: "Jazyk",
   opt_zoom: "Tlačidlo podrobností",
+  opt_animations: "Animácie",
   opt_illustration: "Animovaná ilustrácia",
   opt_illustration_theme: "Téma ilustrácie",
   theme_auto: "Automaticky (podľa témy)",

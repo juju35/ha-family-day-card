@@ -35,6 +35,7 @@ export default {
   opt_show_countdown: "Afișează numărătoarea inversă până la vacanță",
   opt_language: "Limbă",
   opt_zoom: "Buton de detalii",
+  opt_animations: "Animații",
   opt_illustration: "Ilustrație animată",
   opt_illustration_theme: "Tema ilustrației",
   theme_auto: "Automat (urmează tema)",

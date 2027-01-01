@@ -35,6 +35,7 @@ export default {
   opt_show_countdown: "Show holidays countdown",
   opt_language: "Language",
   opt_zoom: "Detail button",
+  opt_animations: "Animations",
   opt_illustration: "Animated illustration",
   opt_illustration_theme: "Illustration theme",
   theme_auto: "Automatic (follows the theme)",

@@ -35,6 +35,7 @@ export default {
   opt_show_countdown: "Visszaszámlálás a szünetig",
   opt_language: "Nyelv",
   opt_zoom: "Részletek gomb",
+  opt_animations: "Animációk",
   opt_illustration: "Animált illusztráció",
   opt_illustration_theme: "Az illusztráció témája",
   theme_auto: "Automatikus (a témát követi)",

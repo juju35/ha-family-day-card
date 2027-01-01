@@ -35,6 +35,7 @@ export default {
   opt_show_countdown: "Prikaži odštevanje do počitnic",
   opt_language: "Jezik",
   opt_zoom: "Gumb za podrobnosti",
+  opt_animations: "Animacije",
   opt_illustration: "Animirana ilustracija",
   opt_illustration_theme: "Tema ilustracije",
   theme_auto: "Samodejno (sledi temi)",

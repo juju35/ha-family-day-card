@@ -35,6 +35,7 @@ export default {
   opt_show_countdown: "Mostrar cuenta atrás de vacaciones",
   opt_language: "Idioma",
   opt_zoom: "Botón de detalle",
+  opt_animations: "Animaciones",
   opt_illustration: "Ilustración animada",
   opt_illustration_theme: "Tema de la ilustración",
   theme_auto: "Automático (sigue el tema)",

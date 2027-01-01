@@ -35,6 +35,7 @@ export default {
   opt_show_countdown: "Mostrar contagem decrescente das férias",
   opt_language: "Idioma",
   opt_zoom: "Botão de detalhe",
+  opt_animations: "Animações",
   opt_illustration: "Ilustração animada",
   opt_illustration_theme: "Tema da ilustração",
   theme_auto: "Automático (segue o tema)",

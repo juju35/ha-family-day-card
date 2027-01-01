@@ -35,6 +35,7 @@ export default {
   opt_show_countdown: "Показване на обратното броене до ваканцията",
   opt_language: "Език",
   opt_zoom: "Бутон за подробности",
+  opt_animations: "Анимации",
   opt_illustration: "Анимирана илюстрация",
   opt_illustration_theme: "Тема на илюстрацията",
   theme_auto: "Автоматично (следва темата)",

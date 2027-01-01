@@ -35,6 +35,7 @@ export default {
   opt_show_countdown: "Visa nedräkning till lovet",
   opt_language: "Språk",
   opt_zoom: "Detaljknapp",
+  opt_animations: "Animationer",
   opt_illustration: "Animerad illustration",
   opt_illustration_theme: "Illustrationens tema",
   theme_auto: "Automatiskt (följer temat)",

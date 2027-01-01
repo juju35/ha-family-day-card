@@ -35,6 +35,7 @@ export default {
   opt_show_countdown: "Прикажи одбројавање до распуста",
   opt_language: "Језик",
   opt_zoom: "Дугме за детаље",
+  opt_animations: "Анимације",
   opt_illustration: "Анимирана илустрација",
   opt_illustration_theme: "Тема илустрације",
   theme_auto: "Аутоматски (прати тему)",

@@ -35,6 +35,7 @@ export default {
   opt_show_countdown: "Показывать обратный отсчёт до каникул",
   opt_language: "Язык",
   opt_zoom: "Кнопка подробностей",
+  opt_animations: "Анимации",
   opt_illustration: "Анимированная иллюстрация",
   opt_illustration_theme: "Тема иллюстрации",
   theme_auto: "Автоматически (по теме)",
