@@ -35,6 +35,7 @@ export default {
   opt_show_countdown: "Vis nedtælling til ferien",
   opt_language: "Sprog",
   opt_zoom: "Detaljeknap",
+  opt_animations: "Animationer",
   opt_illustration: "Animeret illustration",
   opt_illustration_theme: "Illustrationens tema",
   theme_auto: "Automatisk (følger temaet)",

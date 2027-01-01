@@ -35,6 +35,7 @@ export default {
   opt_show_countdown: "Mostra conto alla rovescia delle vacanze",
   opt_language: "Lingua",
   opt_zoom: "Pulsante dettaglio",
+  opt_animations: "Animazioni",
   opt_illustration: "Illustrazione animata",
   opt_illustration_theme: "Tema dell’illustrazione",
   theme_auto: "Automatico (segue il tema)",

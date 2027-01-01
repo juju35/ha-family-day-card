@@ -35,6 +35,7 @@ export default {
   opt_show_countdown: "Pokaż odliczanie do ferii",
   opt_language: "Język",
   opt_zoom: "Przycisk szczegółów",
+  opt_animations: "Animacje",
   opt_illustration: "Animowana ilustracja",
   opt_illustration_theme: "Motyw ilustracji",
   theme_auto: "Automatycznie (według motywu)",

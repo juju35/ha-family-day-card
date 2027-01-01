@@ -35,6 +35,7 @@ export default {
   opt_show_countdown: "Показувати зворотний відлік до канікул",
   opt_language: "Мова",
   opt_zoom: "Кнопка подробиць",
+  opt_animations: "Анімації",
   opt_illustration: "Анімована ілюстрація",
   opt_illustration_theme: "Тема ілюстрації",
   theme_auto: "Автоматично (за темою)",

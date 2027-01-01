@@ -35,6 +35,7 @@ export default {
   opt_show_countdown: "Prikaži odbrojavanje do raspusta",
   opt_language: "Jezik",
   opt_zoom: "Dugme za detalje",
+  opt_animations: "Animacije",
   opt_illustration: "Animirana ilustracija",
   opt_illustration_theme: "Tema ilustracije",
   theme_auto: "Automatski (prati temu)",

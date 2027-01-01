@@ -35,6 +35,7 @@ export default {
   opt_show_countdown: "Εμφάνιση αντίστροφης μέτρησης διακοπών",
   opt_language: "Γλώσσα",
   opt_zoom: "Κουμπί λεπτομερειών",
+  opt_animations: "Κινούμενα σχέδια",
   opt_illustration: "Κινούμενη εικονογράφηση",
   opt_illustration_theme: "Θέμα εικονογράφησης",
   theme_auto: "Αυτόματο (ακολουθεί το θέμα)",

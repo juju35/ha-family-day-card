@@ -35,6 +35,7 @@ export default {
   opt_show_countdown: "Aftellen naar de vakantie tonen",
   opt_language: "Taal",
   opt_zoom: "Detailknop",
+  opt_animations: "Animaties",
   opt_illustration: "Geanimeerde illustratie",
   opt_illustration_theme: "Thema van de illustratie",
   theme_auto: "Automatisch (volgt het thema)",

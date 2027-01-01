@@ -35,6 +35,7 @@ export default {
   opt_show_countdown: "Rādīt atpakaļskaitīšanu līdz brīvdienām",
   opt_language: "Valoda",
   opt_zoom: "Detaļu poga",
+  opt_animations: "Animācijas",
   opt_illustration: "Animēta ilustrācija",
   opt_illustration_theme: "Ilustrācijas motīvs",
   theme_auto: "Automātiski (seko tēmai)",
